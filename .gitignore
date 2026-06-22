@@ -1,0 +1,42 @@
+# Secrets — never commit
+.env
+*.pem
+*.key
+
+# Python
+venv/
+env/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+*.log
+
+# Generated test files at runtime
+jira_tests/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+*~
+
+# ngrok
+ngrok.yml
